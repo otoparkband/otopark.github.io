@@ -94,6 +94,10 @@ html.corner .flash{opacity:1}
       Ohne Bild die Zeile einfach weglassen.
   -->
   <nav class="links" aria-label="Links von otopark">
+    <a class="link" href="https://open.spotify.com/track/27GXOnKUBGVsH7iMF3VQkZ"><!-- TODO: Link zu overflow eintragen -->
+      <span class="txt">overflow<span class="sub">out now on spotify</span></span>
+      <img class="thumb" src="bilder/overflow.webp" alt="" width="240" height="240">
+    </a>
     <a class="link" href="https://open.spotify.com/track/3tSlEqcOaCvUDscZmn88me">
       <span class="txt">jeanny<span class="sub">listen to jeanny on spotify</span></span>
       <img class="thumb" src="bilder/jeanny.webp" alt="" width="240" height="240">
@@ -249,8 +253,8 @@ html.corner .flash{opacity:1}
   first.addEventListener('pointerdown', onTap);
 
   /* Trifft ein Logo (fast) genau eine Ecke, werden alle Farben invertiert –
-     bis zur nächsten Kantenberührung, mindestens aber 5 Sekunden */
-  const CORNER_TOLERANCE = 30, INVERT_MIN_MS = 5000;   // Toleranz in Pixeln, Mindestdauer in ms
+     bis zur nächsten Kantenberührung, mindestens aber 3 Sekunden */
+  const CORNER_TOLERANCE = 15, INVERT_MIN_MS = 3000;   // Toleranz in Pixeln, Mindestdauer in ms
   let invertedAt = 0, undoTimer = 0;
   function edgeHit(isCorner) {
     if (isCorner) {
